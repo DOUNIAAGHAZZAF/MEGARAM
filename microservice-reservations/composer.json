@@ -1,0 +1,18 @@
+{
+    "name": "khadi/microservice-reservations",
+    "autoload": {
+        "psr-4": {
+            "Khadi\\MicroserviceReservations\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "khadija el ghoul",
+            "email": "elghoulkhadija7@gmail.com"
+        }
+    ],
+    "require": {
+        "slim/slim": "^4.15",
+        "slim/psr7": "^1.8"
+    }
+}
